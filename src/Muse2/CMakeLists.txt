@@ -1,0 +1,6 @@
+add_subdirectory(Common)
+add_subdirectory(Engine)
+add_subdirectory(Util)
+add_subdirectory(StdSig)
+add_subdirectory(StdTableLoader)
+add_subdirectory(Node)
